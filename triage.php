@@ -1,6 +1,6 @@
 <?php
-
-echo "<h1>ENFER-DATS Trabajo Práctico - Semana 10</h1>";
+echo "<h1>ENFER-DATS</h1>";
+echo "<h2>Trabajo Práctico - Semana 10</h2>";
 echo "<h2>Clasificación de Prioridad (Triage)</h2>";
 echo "<hr>";
 

@@ -1,20 +1,15 @@
 <?php
-
-echo "<h1>ENFER-DATS  Trabajo Práctico - Semana 10</h1>";
-
-echo "<h2>Script: Costo acumulado de un insumo</h2>";
-
+echo "<h1>ENFER-DATS  </h1>";
+echo "<h2>Trabajo Práctico - Semana 10</h2>";
+echo "<h3>Script: Costo acumulado de un insumo</h3>";
 echo "<hr>";
 
-// Variables
+// Uso de Variables
 $insumo = "Guantes descartables";
 $costoUnitario = 350;
 
-// Título
 echo "<h3>Tabla de costo acumulado de insumos</h3>";
-
 echo "Insumo: <strong>$insumo</strong><br><br>";
-
 echo "Costo unitario: <strong>$$costoUnitario</strong><br><br>";
 
 // Encabezado de la tabla
@@ -25,18 +20,13 @@ echo "<th>Total</th>";
 echo "</tr>";
 
 // Bucle for
-for ($cantidad = 1; $cantidad <= 5; $cantidad++) {
-
+for ($cantidad = 1; $cantidad <= 4; $cantidad++) {
     $total = $cantidad * $costoUnitario;
-
     echo "<tr>";
     echo "<td>$cantidad</td>";
     echo "<td>$$total</td>";
     echo "</tr>";
-
 }
-
 echo "</table>";
-
 
 ?>
