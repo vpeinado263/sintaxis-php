@@ -1,0 +1,11 @@
+services:
+  web:
+    build: .
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    # Solo se monta el código fuente: vendor/ y vendor/autoload.php vienen de
+    # la imagen, de modo que el montaje no tapa las dependencias instaladas.
+    volumes:
+      - ./public:/app/public:ro
+      - ./src:/app/src:ro
+    restart: unless-stopped

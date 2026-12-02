@@ -1,0 +1,35 @@
+# Dependencias
+/vendor/
+/node_modules/
+
+# Entornos y secretos locales
+/.env
+/.env.*
+!/.env.example
+
+# Cachés de herramientas
+/.phpunit.cache/
+/.phpunit.result.cache
+/.phpstan.cache/
+/.php-cs-fixer.cache
+/.php-cs-fixer.php
+/coverage/
+/build/
+
+# Editores e IDE
+/.idea/
+/.vscode/
+/.history/
+*.swp
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Artefactos y temporales
+composer.phar
+*.log
+*.pid
+*.tmp
